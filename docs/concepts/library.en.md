@@ -73,7 +73,7 @@ New file detected (cloud sync) or article fetched (scraper)
   → MIME detection (magic bytes)
   → Text extraction
   → Chunking (~500 tokens, overlap 50)
-  → Embedding (on-prem: bge-m3 local Ollama — Cloud: Mistral EU API)
+  → Embedding (on-prem: bge-m3 local Ollama)
   → ChromaDB insert into the target collection
   → Document RAG-queryable
 ```

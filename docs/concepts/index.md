@@ -2,7 +2,7 @@
 
 !!! info "Usage commun"
     Ces concepts sont **communs à toutes les éditions** (Community,
-    Cloud, on-premise) — légères variations selon l'édition. Ils
+    on-premise) — légères variations selon l'édition. Ils
     décrivent l'usage **côté utilisateur final**, via l'interface web.
 
 - [Obtenir une clé API](get-api-key.md) — créer une clé gratuite

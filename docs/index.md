@@ -5,20 +5,14 @@ déployable directement sur **votre infrastructure**. Elle indexe RSS,
 scrapers web, documents personnels et stockages cloud puis les rend
 interrogeables en langage naturel via RAG. Selon l'édition,
 l'embedding et la synthèse tournent **en local** (on-prem : Ollama +
-bge-m3) ou via une **API externe** : sur le Cloud hébergé, l'embedding
-passe par l'**API Mistral** (UE / France) — clé incluse en Pro, votre
-propre clé en Free — et la synthèse utilise Mistral inclus (Pro) ou
-votre clé BYOK (Free). En on-prem souverain, tout reste local.
+bge-m3) ou via une **API externe** avec vos propres clés (BYOK). En
+on-prem souverain, tout reste local.
 
-Myeline se décline en deux grandes familles d'édition, plus une offre
-sur-mesure :
+Myeline se décline en deux familles d'édition :
 
 - **[Community / Self-host (OSS)](community/index.md)** — l'édition
   **open source (AGPL-3.0)**, mono-utilisateur, à auto-héberger
   gratuitement (BYOK + Ollama local).
-- **[Cloud / Hébergé](cloud/index.md)** — la version SaaS sur
-  [myeline.io](https://myeline.io) : **Free** (votre clé) ou **Pro**
-  à 7,90 €/mois (Mistral inclus, essai 15 jours), rien à installer.
 - **[On-premise / Souverain](editions/index.md)** — déploiement sur
   **votre infrastructure** (air-gap ou BYOK), multi-tenant : une
   installation **sur-mesure, sur devis**.
@@ -26,11 +20,6 @@ sur-mesure :
 L'usage des fonctionnalités (recherche RAG, bibliothèque, connecteurs,
 conversations, veille) est **commun à toutes les éditions** et décrit
 dans les [Concepts (toutes éditions)](concepts/index.md).
-
-!!! tip "Vous utilisez la version hébergée (myeline.io) ?"
-    Commencez par le [Cloud / Hébergé](cloud/index.md), les
-    [Premiers pas](cloud/getting-started.md) et le guide
-    [Obtenir une clé API gratuite en 2 minutes](concepts/get-api-key.md).
 
 ---
 
@@ -58,16 +47,6 @@ dans les [Concepts (toutes éditions)](concepts/index.md).
     et activez les connecteurs cloud avec vos propres apps OAuth.
 
     [:octicons-arrow-right-24: En savoir plus](editions/sovereign-hybrid.md)
-
--   :material-cloud:{ .lg .middle } **Cloud (SaaS)**
-
-    ---
-
-    Hébergé sur myeline.io (UE / France), rien à installer. **Free**
-    gratuit avec votre clé API, **Pro** à 7,90 €/mois avec Mistral
-    inclus (essai 15 jours). Besoin d'on-premise ? Sur devis.
-
-    [:octicons-arrow-right-24: En savoir plus](editions/cloud.md)
 
 -   :fontawesome-brands-github:{ .lg .middle } **Community / Self-Host**
 

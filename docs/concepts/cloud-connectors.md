@@ -58,7 +58,7 @@ walkthrough complet :
 **Pourquoi c'est obligatoire** : le redirect URI OAuth pointe vers
 `https://<votre-domaine>/user/cloud/<provider>/callback`. Les
 providers vérifient ce redirect contre la whitelist de l'app qui
-initie le flow — l'app OAuth de myeline.io ne peut pas servir vos
+initie le flow — une app OAuth partagée ne peut pas servir vos
 utilisateurs.
 
 ## Fréquence de synchronisation

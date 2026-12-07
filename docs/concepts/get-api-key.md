@@ -1,14 +1,9 @@
 # Obtenir une clé API gratuite en 2 minutes
 
-Sur l'édition **Free** de Myeline, vous apportez votre propre clé API
+Avec Myeline en BYOK, vous apportez votre propre clé API
 IA (BYOK). Bonne nouvelle : plusieurs fournisseurs offrent un **niveau
 gratuit**, sans carte bancaire. Ce guide vous montre la procédure la
 plus rapide.
-
-!!! tip "Vous êtes sur l'édition Pro ?"
-    Pas besoin de clé : **Mistral est inclus**. Ce guide ne concerne
-    que l'édition [Free](../editions/cloud.md), où vous apportez votre
-    propre clé.
 
 ## Le plus simple : Google Gemini (gratuit, sans carte)
 

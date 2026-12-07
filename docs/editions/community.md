@@ -13,11 +13,11 @@ sans facturation et sans dépendance externe, c'est cette édition.
 [:fontawesome-brands-github: Le code sur GitHub](https://github.com/ClaraVnk/myeline){ .md-button .md-button--primary }
 [:material-book-open-variant: Guide self-host](https://github.com/ClaraVnk/myeline/blob/main/docs/SELF_HOSTING.md){ .md-button }
 
-!!! info "Community vs éditions hébergées / on-prem"
+!!! info "Community vs éditions on-prem"
     Cette page couvre l'édition **open source, mono-utilisateur**. Les
-    fonctionnalités multi-tenant (organisations et équipes,
-    facturation) ne font **pas** partie de ce
-    projet — elles relèvent de l'[édition Cloud (SaaS)](cloud.md) et des
+    fonctionnalités multi-tenant (organisations et équipes)
+    ne font **pas** partie de ce
+    projet — elles relèvent des
     [éditions on-prem Souverain / Souverain-hybride](sovereign-hybrid.md).
 
 ## Pour qui ?
@@ -99,21 +99,20 @@ Détails complets, scopes et liens consoles dans le
 
 ## Ce qui la distingue des autres éditions
 
-| Critère                         | Community (Self-Host)        | Cloud (SaaS)                 | Souverain / Souverain-hybride |
-|---------------------------------|------------------------------|------------------------------|-------------------------------|
-| **Licence**                     | Open source **AGPL-3.0**     | Propriétaire (SaaS)          | Propriétaire (sur devis)      |
-| **Coût**                        | Gratuit                      | Free / Pro 7,90 €/mois       | Sur devis                     |
-| **Hébergement**                 | Votre infra                  | Cloud Myeline (UE)           | Votre infra                   |
-| **Utilisateurs**                | **Mono-utilisateur**         | Multi (par siège / org)      | Multi-tenant                  |
-| **Synthèse IA**                 | BYOK **+ Ollama local**      | Mistral inclus / BYOK        | Ollama local et/ou BYOK       |
-| **Connecteurs cloud**           | Tous (vos apps OAuth)        | Tous                         | Tous (BYOC) / S3+WebDAV (air-gap) |
-| **Organisations & équipes**     | ❌                           | ✅ (Pro)                     | ✅                            |
-| **Facturation / Stripe**        | ❌                           | ✅                           | ❌                            |
-| **Support**                     | Communautaire (best-effort)  | Selon formule                | Inclus au contrat             |
+| Critère                         | Community (Self-Host)        | Souverain / Souverain-hybride |
+|---------------------------------|------------------------------|-------------------------------|
+| **Licence**                     | Open source **AGPL-3.0**     | Propriétaire (sur devis)      |
+| **Coût**                        | Gratuit                      | Sur devis                     |
+| **Hébergement**                 | Votre infra                  | Votre infra                   |
+| **Utilisateurs**                | **Mono-utilisateur**         | Multi-tenant                  |
+| **Synthèse IA**                 | BYOK **+ Ollama local**      | Ollama local et/ou BYOK       |
+| **Connecteurs cloud**           | Tous (vos apps OAuth)        | Tous (BYOC) / S3+WebDAV (air-gap) |
+| **Organisations & équipes**     | ❌                           | ✅                            |
+| **Support**                     | Communautaire (best-effort)  | Inclus au contrat             |
 
 En résumé : l'édition Community est le **socle open source mono-utilisateur**.
-Les organisations, la facturation et le multi-tenant sont
-réservés aux éditions [Cloud](cloud.md) et
+Les organisations et le multi-tenant sont
+réservés aux éditions
 [Souverain / Souverain-hybride](sovereign-hybrid.md).
 
 ## Démarrer

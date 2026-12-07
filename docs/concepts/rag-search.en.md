@@ -8,7 +8,7 @@ get a synthesised answer **with source citations**.
 ```
 User question
   ↓
-Embedding (on-prem: bge-m3 local Ollama — Cloud: Mistral EU API)
+Embedding (on-prem: bge-m3 local Ollama)
   ↓
 ChromaDB hybrid search (RRF + MMR over the selected scopes)
   ↓
@@ -25,9 +25,6 @@ Answer + citations [1], [2], [3]…
 
 - In **sovereign / hybrid on-prem**: always **local** (bge-m3 via
   Ollama, on your infra).
-- On the **hosted Cloud**: through the **Mistral embedding API** (EU /
-  France) — included platform key on Pro, **your own key** on Free (a
-  Mistral or OpenAI key; Claude/Gemini can't index).
 
 Synthesis:
 
@@ -35,7 +32,6 @@ Synthesis:
   depending on what you host)
 - In sovereign-hybrid: local Ollama by default, or per-organisation
   switch to Mistral / Claude / OpenAI / Gemini with your key (BYOK)
-- On the Cloud: included Mistral (Pro) or your BYOK key (Free)
 
 ## Citations
 

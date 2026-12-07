@@ -67,7 +67,7 @@ connecteur) est dans le
 - **Comprendre l'usage** : [Concepts (toutes éditions)](../concepts/index.md).
 - **Comparer les éditions** : [Choisir son édition](../editions/index.md).
 - **Besoin de multi-tenant, d'équipes ou de support contractuel ?**
-  Voir le [Cloud (SaaS)](../cloud/index.md) ou l'offre
+  Voir l'offre
   [On-premise / Souverain](../editions/sovereign.md) (sur devis).
 
 ## Licence

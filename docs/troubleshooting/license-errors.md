@@ -2,7 +2,7 @@
 
 !!! info "Édition"
     **On-premise (sur devis) uniquement.** **Community** : open source,
-    pas de licence. **Cloud** : facturation via Stripe.
+    pas de licence.
 
 Le système de licence Myeline utilise des signatures **Ed25519
 hors-ligne** (pas d'appel réseau pour valider). Les erreurs les plus

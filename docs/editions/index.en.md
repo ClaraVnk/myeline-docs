@@ -1,8 +1,8 @@
 # Choose your edition
 
-Myeline comes in **three families**, depending on whether you want to
-self-host for free, use the hosted version with nothing to install, or
-deploy a bespoke installation on your own infrastructure.
+Myeline comes in **two families**, depending on whether you want to
+self-host for free or deploy a bespoke installation on your own
+infrastructure.
 
 <div class="grid cards" markdown>
 
@@ -15,16 +15,6 @@ deploy a bespoke installation on your own infrastructure.
     licence and no organisation.
 
     [:octicons-arrow-right-24: Community / Self-host](../community/index.md)
-
--   :material-cloud:{ .lg .middle } **Cloud / Hosted**
-
-    ---
-
-    Hosted on [myeline.io](https://myeline.io) (EU / France), nothing
-    to install. **Free** (your key), **Pro** at €7.90/mo with Mistral
-    included (15-day trial), per-seat teams.
-
-    [:octicons-arrow-right-24: Cloud / Hosted](../cloud/index.md)
 
 -   :material-shield-lock:{ .lg .middle } **On-premise / Sovereign (quote-based)**
 
@@ -98,15 +88,6 @@ Full walkthrough:
 [Sovereign-hybrid installation § Cloud connectors](../install/sovereign-hybrid.md#byoc).
 
 [Learn more →](sovereign-hybrid.md){ .md-button .md-button--primary }
-
-## What about the Cloud edition?
-
-If you have no self-hosting constraint, the [Cloud (SaaS)
-edition](cloud.md) is the fastest path: free account, cloud
-connectors, RAG search, no server to manage (**Free** or **Pro at
-€7.90/mo**). If sovereignty or air-gap are requirements, the
-**On-premise / Sovereign** offering is a **bespoke, quote-based**
-installation — let's talk: [hello@myeline.io](mailto:hello@myeline.io).
 
 ## Migrating between editions
 

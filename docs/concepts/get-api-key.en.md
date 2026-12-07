@@ -1,13 +1,8 @@
 # Get a free AI API key in 2 minutes
 
-On Myeline's **Free** edition, you bring your own AI API key (BYOK).
+With Myeline in BYOK mode, you bring your own AI API key.
 Good news: several providers offer a **free tier**, no credit card
 needed. This guide shows the fastest route.
-
-!!! tip "Are you on the Pro edition?"
-    No key needed: **Mistral is included**. This guide only concerns
-    the [Free](../editions/cloud.md) edition, where you bring your own
-    key.
 
 ## Easiest: Google Gemini (free, no card)
 

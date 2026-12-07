@@ -1,7 +1,7 @@
 # Concepts (all editions)
 
 !!! info "Shared usage"
-    These concepts are **common to all editions** (Community, Cloud,
+    These concepts are **common to all editions** (Community,
     on-premise) — with slight variations per edition. They describe
     usage **on the end-user side**, via the web interface.
 

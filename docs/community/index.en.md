@@ -66,7 +66,6 @@ is in the
 - **Understand usage**: [Concepts (all editions)](../concepts/index.md).
 - **Compare editions**: [Choose your edition](../editions/index.md).
 - **Need multi-tenant, teams or contractual support?** See the
-  [Cloud (SaaS)](../cloud/index.md) or the
   [On-premise / Sovereign](../editions/sovereign.md) offer (quote-based).
 
 ## Licence
