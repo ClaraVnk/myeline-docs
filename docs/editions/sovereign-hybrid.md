@@ -101,16 +101,15 @@ clé est enregistrée).
 
 Pour activer les connecteurs cloud (Google Drive, OneDrive, Dropbox,
 kDrive) en souverain-hybride, vous devez **enregistrer vos propres
-apps OAuth** chez chaque provider. Les credentials de myeline.io ne
-fonctionnent que pour le SaaS central.
+apps OAuth** chez chaque provider : les redirect URIs doivent
+pointer vers votre propre domaine.
 
 **Pourquoi ?** Vos utilisateurs internes accèdent à Myeline via
 `https://myeline.acme.local/...`, donc le redirect URI OAuth est
 `https://myeline.acme.local/user/cloud/gdrive/callback`. Google /
 Microsoft / Dropbox vérifient le redirect URI contre la liste blanche
-de l'app OAuth qui a initié le flow — Myeline central n'a pas
-votre URL dans sa whitelist (et nous ne pouvons pas la rajouter à
-l'échelle pour des raisons de sécurité et de scalabilité).
+de l'app OAuth qui a initié le flow — seule une app OAuth
+enregistrée par vous peut avoir votre URL dans sa whitelist.
 
 Voir le walkthrough détaillé :
 [Installation souverain-hybride § BYOC](../install/sovereign-hybrid.md#byoc).

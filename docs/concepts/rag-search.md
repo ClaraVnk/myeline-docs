@@ -9,7 +9,7 @@ des sources**.
 ```
 Question utilisateur
   ↓
-Embedding (on-prem : bge-m3 Ollama local — Cloud : API Mistral UE)
+Embedding (on-prem : bge-m3 Ollama local)
   ↓
 ChromaDB hybrid search (RRF + MMR sur les scopes sélectionnés)
   ↓
@@ -26,9 +26,6 @@ L'**embedding dépend de l'édition** :
 
 - En **on-prem souverain / hybride** : toujours **local** (bge-m3 via
   Ollama, chez vous).
-- Sur le **Cloud hébergé** : via l'**API d'embedding Mistral** (UE /
-  France) — clé plateforme incluse en Pro, **votre propre clé** en Free
-  (une clé Mistral ou OpenAI ; Claude/Gemini ne peuvent pas indexer).
 
 La synthèse :
 
@@ -37,7 +34,6 @@ La synthèse :
 - En souverain-hybride : Ollama local par défaut, ou bascule par
   organisation vers Mistral / Claude / OpenAI / Gemini avec votre
   clé (BYOK)
-- Sur le Cloud : Mistral inclus (Pro) ou votre clé BYOK (Free)
 
 ## Citations
 

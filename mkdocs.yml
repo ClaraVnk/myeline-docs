@@ -51,9 +51,6 @@ theme:
 
 extra:
   social:
-    - icon: fontawesome/solid/globe
-      link: https://myeline.io
-      name: Site officiel
     - icon: fontawesome/solid/envelope
       link: mailto:hello@myeline.io
       name: Contact
@@ -117,13 +114,9 @@ plugins:
             "Accueil": "Home"
             "Choisir son édition": "Choose your edition"
             "Community / Self-Host (open source)": "Community / Self-Host (open source)"
-            "Cloud (SaaS)": "Cloud (SaaS)"
             "Souverain (air-gap)": "Sovereign (air-gap)"
             "Souverain-hybride (BYOK)": "Sovereign-hybrid (BYOK)"
             "Community / Self-host (OSS)": "Community / Self-host (OSS)"
-            "Cloud / Hébergé": "Cloud / Hosted"
-            "Premiers pas": "Getting started"
-            "FAQ Cloud": "Cloud FAQ"
             "Concepts (toutes éditions)": "Concepts (all editions)"
             "Obtenir une clé API": "Get an API key"
             "Bibliothèque": "Library"
@@ -162,15 +155,10 @@ nav:
   - Choisir son édition:
       - editions/index.md
       - Community / Self-Host (open source): editions/community.md
-      - Cloud (SaaS): editions/cloud.md
       - Souverain (air-gap): editions/sovereign.md
       - Souverain-hybride (BYOK): editions/sovereign-hybrid.md
   - Community / Self-host (OSS):
       - community/index.md
-  - Cloud / Hébergé:
-      - cloud/index.md
-      - Premiers pas: cloud/getting-started.md
-      - FAQ Cloud: cloud/faq.md
   - Concepts (toutes éditions):
       - concepts/index.md
       - Obtenir une clé API: concepts/get-api-key.md

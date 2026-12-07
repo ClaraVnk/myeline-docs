@@ -100,7 +100,7 @@ Dropbox.
   You run on https://myeline.acme.local, so the redirect URIs point
   to that domain. You must register your own OAuth apps with each
   provider (Google / Microsoft / Dropbox) and authorise your URIs;
-  myeline.io credentials will not work here.
+  third-party OAuth credentials will not work here.
 ```
 
 #### Google Drive (service account)

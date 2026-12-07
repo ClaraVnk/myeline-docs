@@ -2,7 +2,7 @@
 
 !!! info "Édition"
     Concerne **toutes les éditions**, avec des postures différentes :
-    **Cloud** = Myeline est sous-traitant (DPA) ; **On-premise** = vous
+    **On-premise** = vous
     êtes responsable de traitement ; **Community** = open source.
 
 Cette page documente la posture RGPD de Myeline en éditions on-prem

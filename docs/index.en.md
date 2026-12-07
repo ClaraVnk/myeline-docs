@@ -5,19 +5,14 @@ directly on **your infrastructure**. It indexes RSS feeds, web
 scrapers, personal documents and cloud storage then makes everything
 queryable in natural language via RAG. Depending on the edition,
 embedding and synthesis run **locally** (on-prem: Ollama + bge-m3) or
-through an **external API**: on the hosted Cloud, embedding goes
-through the **Mistral API** (EU / France) — included key on Pro, your
-own key on Free — and synthesis uses included Mistral (Pro) or your
-BYOK key (Free). In sovereign on-prem, everything stays local.
+through an **external API** with your own keys (BYOK). In sovereign
+on-prem, everything stays local.
 
-Myeline comes in two main edition families, plus a bespoke offering:
+Myeline comes in two edition families:
 
 - **[Community / Self-host (OSS)](community/index.md)** — the
   **open-source (AGPL-3.0)**, single-user edition to self-host for free
   (BYOK + local Ollama).
-- **[Cloud / Hosted](cloud/index.md)** — the SaaS version on
-  [myeline.io](https://myeline.io): **Free** (your key) or **Pro** at
-  €7.90/mo (Mistral included, 15-day trial), nothing to install.
 - **[On-premise / Sovereign](editions/index.md)** — deployment on
   **your infrastructure** (air-gap or BYOK), multi-tenant: a
   **bespoke, quote-based** installation.
@@ -25,11 +20,6 @@ Myeline comes in two main edition families, plus a bespoke offering:
 Feature usage (RAG search, library, connectors, conversations, watch)
 is **common to all editions** and described in the
 [Concepts (all editions)](concepts/index.md).
-
-!!! tip "Using the hosted version (myeline.io)?"
-    Start with the [Cloud / Hosted](cloud/index.md) page,
-    [Getting started](cloud/getting-started.md) and the
-    [Get a free AI API key in 2 minutes](concepts/get-api-key.md) guide.
 
 ---
 
@@ -57,16 +47,6 @@ is **common to all editions** and described in the
     and enable cloud connectors with your own OAuth apps.
 
     [:octicons-arrow-right-24: Learn more](editions/sovereign-hybrid.md)
-
--   :material-cloud:{ .lg .middle } **Cloud (SaaS)**
-
-    ---
-
-    Hosted on myeline.io (EU / France), nothing to install. **Free**
-    is free with your own API key, **Pro** at €7.90/mo with Mistral
-    included (15-day trial). Need on-premise? On quote.
-
-    [:octicons-arrow-right-24: Learn more](editions/cloud.md)
 
 -   :fontawesome-brands-github:{ .lg .middle } **Community / Self-Host**
 

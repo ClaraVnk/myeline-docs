@@ -143,15 +143,3 @@ podman exec myeline-worker rq requeue --queue myeline --all
 ```
 
 Then check Ollama state (see [Ollama issues](ollama-issues.md)).
-
-## Free tier — limits
-
-**Free**-tier accounts have strict limits:
-
-- **One sync per 24 h**, regardless of cron cadence.
-- Library capped at **500 documents**.
-- Custom RSS/web sources capped at **50 sources**, **100 articles
-  per source**.
-
-The `/user/cloud` progress banner explicitly shows the next allowed
-slot. No way to bypass without upgrading to the **Pro** plan.

@@ -101,7 +101,7 @@ C'est **le moment-clé** du déploiement souverain-hybride. Vous devez
   Vous tournez sur https://myeline.acme.local, donc les redirect URIs
   pointent vers ce domaine. Vous devez créer vos propres apps OAuth
   chez chaque provider (Google / Microsoft / Dropbox) et autoriser
-  vos URIs ; les credentials de myeline.io ne fonctionneront pas ici.
+  vos URIs ; des credentials OAuth tiers ne fonctionneront pas ici.
 ```
 
 #### Google Drive (compte de service)

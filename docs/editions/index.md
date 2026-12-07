@@ -1,9 +1,8 @@
 # Choisir son édition
 
-Myeline existe en **trois familles**, selon que vous voulez héberger
-vous-même gratuitement, utiliser la version hébergée sans rien
-installer, ou déployer une installation sur-mesure sur votre propre
-infrastructure.
+Myeline existe en **deux familles**, selon que vous voulez héberger
+vous-même gratuitement ou déployer une installation sur-mesure sur
+votre propre infrastructure.
 
 <div class="grid cards" markdown>
 
@@ -16,16 +15,6 @@ infrastructure.
     Ollama**, sans licence ni organisation.
 
     [:octicons-arrow-right-24: Community / Self-host](../community/index.md)
-
--   :material-cloud:{ .lg .middle } **Cloud / Hébergé**
-
-    ---
-
-    Hébergé sur [myeline.io](https://myeline.io) (UE / France), rien à
-    installer. **Free** gratuit (votre clé), **Pro** à 7,90 €/mois
-    Mistral inclus (essai 15 jours), équipes par siège.
-
-    [:octicons-arrow-right-24: Cloud / Hébergé](../cloud/index.md)
 
 -   :material-shield-lock:{ .lg .middle } **On-premise / Souverain (sur devis)**
 
@@ -99,16 +88,6 @@ Voir le walkthrough complet :
 [Installation souverain-hybride § Connecteurs cloud](../install/sovereign-hybrid.md#byoc).
 
 [En savoir plus →](sovereign-hybrid.md){ .md-button .md-button--primary }
-
-## Et l'édition Cloud ?
-
-Si vous n'avez pas de contrainte de self-hosting, l'[édition Cloud
-(SaaS)](cloud.md) est le chemin le plus rapide : compte gratuit,
-connecteurs cloud, recherche RAG, sans serveur à gérer (**Free** ou
-**Pro à 7,90 €/mois**). Si la souveraineté ou l'air-gap sont des
-exigences, l'offre **On-premise / Souverain** est une installation
-**sur-mesure, sur devis** — parlons-en :
-[hello@myeline.io](mailto:hello@myeline.io).
 
 ## Migration entre éditions
 

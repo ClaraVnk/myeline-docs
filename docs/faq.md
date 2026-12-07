@@ -32,34 +32,6 @@ perpétuelle, par construction).
 Oui — licence de 30 jours pour évaluation, à demander sur le même
 canal. Couvre toutes les fonctionnalités du tier hybride.
 
-## Tarifs (offre hébergée)
-
-### Combien coûte l'offre hébergée sur myeline.io ?
-
-- **Free** : **gratuit**, sans limite de durée — vous branchez votre
-  **propre clé IA** (BYOK, Mistral / OpenAI / Claude / Gemini).
-- **Pro** : **7,90 €/mois**, **facturation mensuelle**, avec **15 jours
-  d'essai gratuit**. Mistral inclus (aucune clé à gérer) et toutes les
-  limites levées.
-- **Équipes / organisations** : facturées **par siège**, soit
-  **7,90 €/membre**.
-- **On-premise / Souverain** : installation **sur-mesure, sur devis** —
-  [nous contacter](mailto:hello@myeline.io).
-
-Détail : [Édition Cloud](editions/cloud.md).
-
-### L'essai Pro est-il vraiment gratuit ?
-
-Oui : **15 jours**, aucun débit avant J+15, annulable à tout moment
-(carte requise pour démarrer l'essai). À la fin de l'essai, vous passez
-en Pro mensuel à 7,90 €/mois, ou vous revenez en Free.
-
-### Y a-t-il une offre annuelle ?
-
-Non. L'offre **Pro est mensuelle uniquement** (7,90 €/mois). Pour un
-besoin on-premise, le tarif est **sur devis** — parlons-en :
-[hello@myeline.io](mailto:hello@myeline.io).
-
 ## Données
 
 ### Mes données quittent-elles mon réseau ?
@@ -164,8 +136,6 @@ Pas d'API REST exposée formellement aux utilisateurs finaux dans
 les éditions actuelles. L'admin a accès aux endpoints internes
 (`/admin/*`, `/metrics`, `/healthz`), et les blueprints Flask sont
 introspectables si vous voulez scripter en interne.
-
-Une API publique (REST + OpenAPI) est sur la roadmap pour Q4 2026.
 
 ## Support
 

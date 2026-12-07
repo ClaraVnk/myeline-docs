@@ -3,9 +3,7 @@
 !!! info "On-premise / Sovereign — quote-based"
     The multi-tenant administration described here applies to
     **on-premise** deployments (**bespoke, quote-based**
-    installations). On the [Cloud / Hosted](../cloud/index.md) offer,
-    team management happens from your dashboard (per-seat billing), with
-    no server admin interface.
+    installations).
 
 The Myeline admin interface is reachable at
 `https://<your-domain>/admin` for accounts flagged `is_admin`.

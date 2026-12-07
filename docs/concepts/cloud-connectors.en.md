@@ -55,7 +55,7 @@ apps** with Microsoft / Dropbox / Notion. See the full walkthrough:
 **Why this is mandatory**: the OAuth redirect URI points to
 `https://<your-domain>/user/cloud/<provider>/callback`. Providers
 check this redirect against the whitelist of the app that initiated
-the flow — myeline.io's OAuth app cannot serve your users.
+the flow — a shared OAuth app cannot serve your users.
 
 ## Sync frequency
 

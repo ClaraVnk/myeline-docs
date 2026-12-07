@@ -97,14 +97,14 @@ flask reindex-embeddings
 
 To enable cloud connectors (Google Drive, OneDrive, Dropbox, kDrive)
 in sovereign-hybrid, you must **register your own OAuth apps** with
-each provider. Myeline.io credentials only work for the central SaaS.
+each provider: the redirect URIs must point to your own domain.
 
 **Why?** Your internal users access Myeline via
 `https://myeline.acme.local/...`, so the OAuth redirect URI is
 `https://myeline.acme.local/user/cloud/gdrive/callback`. Google /
 Microsoft / Dropbox check the redirect URI against the OAuth app's
-whitelist — central Myeline does not have your URL in its whitelist
-(and we cannot add it at scale for security and scalability reasons).
+whitelist — only an OAuth app you register yourself can have your URL
+in its whitelist.
 
 See the detailed walkthrough:
 [Sovereign-hybrid installation § BYOC](../install/sovereign-hybrid.md#byoc).

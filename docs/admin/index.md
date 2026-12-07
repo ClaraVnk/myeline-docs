@@ -3,9 +3,7 @@
 !!! info "On-premise / Souverain — sur devis"
     L'administration multi-tenant décrite ici concerne les
     déploiements **on-premise** (installations **sur-mesure, sur
-    devis**). Sur le [Cloud / Hébergé](../cloud/index.md), la gestion
-    d'équipe se fait depuis votre tableau de bord (facturation par
-    siège), sans interface d'admin serveur.
+    devis**).
 
 L'interface d'administration de Myeline est accessible à
 `https://<votre-domaine>/admin` pour les comptes flaggés `is_admin`.
